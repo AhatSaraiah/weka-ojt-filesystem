@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project aims to develop a secure web-based file storage system that allows users to upload, download, and manage their files. The application will be implemented in Python using the Flask framework, and it will utilize MySQL for storing user data and file information. The project involves the creation of RESTful APIs, implementing security measures, and providing a user-friendly web interface.
+This project aims to develop a secure web-based file storage system that allows users to upload, download, and manage their files. The application will be implemented in Python using the Fast Api, and it will utilize MySQL for storing user data and file information. The project involves the creation of RESTful APIs, implementing security measures, and providing a user-friendly web interface.
 
 ## Features
 
