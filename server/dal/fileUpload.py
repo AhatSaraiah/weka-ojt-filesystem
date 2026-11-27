@@ -5,9 +5,12 @@ from dal.mysql_connection import get_database_connection
 
 
 
-AWS_ACCESS_KEY_ID = "AKIATCKAO3E54RUT3WWQ"
-AWS_SECRET_ACCESS_KEY = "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"
-AWS_REGION_NAME = "eu-north-1"
+import os
+
+# Credentials come from the environment; never commit real keys.
+AWS_ACCESS_KEY_ID = os.environ.get("AWS_ACCESS_KEY_ID", "")
+AWS_SECRET_ACCESS_KEY = os.environ.get("AWS_SECRET_ACCESS_KEY", "")
+AWS_REGION_NAME = os.environ.get("AWS_REGION_NAME", "eu-north-1")
 S3_BUCKET_NAME = "file-management-fastapi"
 
 # Initialize S3 client
